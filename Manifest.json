@@ -1,0 +1,9 @@
+{
+  "name": "ROTA",
+  "short_name": "ROTA",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5eee3",
+  "theme_color": "#8b6548",
+  "orientation": "any"
+}
